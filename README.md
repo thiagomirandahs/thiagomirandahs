@@ -73,9 +73,9 @@ Plataforma full-stack que descobre dispositivos na rede automaticamente (ICMP/AR
 Plataforma full-stack para gestão de pessoas com **integração de relógio biométrico (Control iD)**, **folha de pagamento conforme CLT**, banco de horas (50%/100%), gestão de férias e benefícios. Arquitetura **SaaS multi-tenant** com isolamento por empresa, **JWT + RBAC**, deploy em VPS Linux com nginx e SSL automático.
 `FastAPI` · `React 19 + TypeScript` · `MySQL` · `SQLAlchemy 2.0` · `Tailwind` · `Vite`
 
-#### 📊 [**Inteligência Comercial**](https://github.com/thiagomirandahs/inteligencia-comercial) — ETL + dashboards + API
-Pipeline de dados ponta a ponta que integra **Callix + CRM**, consolida em **PostgreSQL** e serve **dashboards e uma API** — transformando dados operacionais em inteligência para a área comercial.
-`Python` · `PostgreSQL` · `ETL` · `API`
+#### 🎮 [**Além da Jornada**](https://github.com/thiagomirandahs/alem-da-jornada) — Jogo 3D cooperativo e educativo (Godot 4)
+Jogo cooperativo em 3D para **Windows e Android**, com **servidor dedicado e autoritativo** para até 8 jogadores. Protótipo jogável, com testes automatizados e de integração de rede. Projeto pessoal em desenvolvimento.
+`Godot 4` · `GDScript` · `Multiplayer (ENet)` · `Android`
 
 #### 🚚 [**CASE Moura**](https://github.com/thiagomirandahs/CASE-MOURA) — Gestão de Coletas (C#/.NET 8)
 Sistema full-stack de gestão de coletas com **Clean Architecture**, EF Core/SQL Server, autenticação **JWT**, dashboard e demo ao vivo. Case técnico de desenvolvedor web em .NET.
